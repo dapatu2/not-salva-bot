@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+rates_cache.json
+crypto_rates_cache.json
+config.json
